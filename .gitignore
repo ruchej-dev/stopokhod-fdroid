@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+fdroid/repo/status/
+config.yml
+*.keystore
+*.p12

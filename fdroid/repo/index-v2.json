@@ -1,0 +1,126 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "Stopokhod"
+    },
+    "description": {
+      "en-US": "Self-hosted F-Droid repository for Stopokhod / Стопоход: official builds published by the author under the Stopokhod Non-Commercial License 1.1."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "da99ea3f69b665a80c417badf6465ca1def9f3715c8793a1368846d8c6105729",
+        "size": 31633
+      }
+    },
+    "address": "https://ruchej-dev.github.io/stopokhod-fdroid/fdroid/repo",
+    "timestamp": 1797411920000,
+    "categories": {
+      "Health & Fitness": {
+        "name": {
+          "en-US": "Health & Fitness"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.stopokhod.app": {
+      "metadata": {
+        "added": 1797411873000,
+        "categories": [
+          "Health & Fitness"
+        ],
+        "changelog": "https://github.com/ruchej-dev/stopokhod/blob/main/CHANGELOG.md",
+        "issueTracker": "https://github.com/ruchej-dev/stopokhod/issues",
+        "lastUpdated": 1797411873000,
+        "license": "Proprietary",
+        "sourceCode": "https://github.com/ruchej-dev/stopokhod",
+        "webSite": "https://github.com/ruchej-dev/stopokhod",
+        "authorName": "Alexander Grigoryevich Vinogradov",
+        "name": {
+          "en-US": "Stopokhod"
+        },
+        "summary": {
+          "en-US": "Private step tracker for Android"
+        },
+        "description": {
+          "en-US": "Stopokhod / Стопоход is a private step tracker for Android: today's steps,\ndistance, calories, goal, multi-day report, workouts with GPS routes, widgets,\nswitchable launcher icon, and CSV/JSON/GPX export. No accounts, ads or telemetry.\n\nThis repository contains the official builds published by the author. The app\nis source-available under the Stopokhod Non-Commercial License 1.1: unmodified\ncopies may be redistributed free of charge with attribution, links, name and\nicon preserved; modification, rebranding, advertising and paid features are\nprohibited."
+        },
+        "preferredSigner": "6060d17336dc251084b989b6aa1515e501b5b5142c1d40a80f00b1b1558ec2a2"
+      },
+      "versions": {
+        "3a62d1ed848b7a26a866c06effa6ff9854457b7f10d4b79b03d4ac0041d92a5c": {
+          "added": 1797411873000,
+          "file": {
+            "name": "/com.stopokhod.app_6.apk",
+            "sha256": "3a62d1ed848b7a26a866c06effa6ff9854457b7f10d4b79b03d4ac0041d92a5c",
+            "size": 4059337
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.5.0",
+            "versionCode": 6,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "6060d17336dc251084b989b6aa1515e501b5b5142c1d40a80f00b1b1558ec2a2"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACTIVITY_RECOGNITION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_HEALTH"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.health.READ_STEPS"
+              },
+              {
+                "name": "android.permission.health.WRITE_STEPS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.stopokhod.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

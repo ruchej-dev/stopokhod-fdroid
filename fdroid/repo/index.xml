@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="Stopokhod" pubkey="3082058e30820376a003020102020900b34ae60103d2ef6f300d06092a864886f70d01010c05003074310b3009060355040613025255312a3028060355040a1321416c6578616e64657220477269676f727965766963682056696e6f677261646f7631123010060355040b130953746f706f6b686f64312530230603550403131c53746f706f6b686f6420462d44726f6964205265706f7369746f72793020170d3236313231363039303333365a180f32303534303530333039303333365a3074310b3009060355040613025255312a3028060355040a1321416c6578616e64657220477269676f727965766963682056696e6f677261646f7631123010060355040b130953746f706f6b686f64312530230603550403131c53746f706f6b686f6420462d44726f6964205265706f7369746f727930820222300d06092a864886f70d01010105000382020f003082020a0282020100e16691dcd868edc93205ede8e58e60624723afa74c7628a32d3bdfd84edc64f614b8686d2ebddabb4f56368c2a63b62f4324268049be3b21004c32598110662b963d7b0cc9dbab0ee654fd85f21e8619fa998300d27ba875463cfb956ba9deb045dad09add1e85540c3fe242e2d2145f0ab478f90e18f9af6aaf84f87f2894bcc3b9b0b80e21e05113309420e2ecb10f8a87975e786c9580e321043612d5a8231867596bb9edd1cb58bf5a6359f3262b0d0148302bdd67246a15f3c71859ccaf7ae3feabce34678870e1e98cb341e2486a3bb2501dbb9422258ed06ade6292b006f9ee52e6eeb4bb8a81fa0c643c041ffc7df49b5615948a51034801999764a40e3a1beb345dd6dbad52bb25accacbcf1ed85272b8f9da7813ed25cbd82a2c99adab22a80d441eefef9464b6f3617cd47dbc11baf71658ffc077b3b7b95dac7855200a2ee2904c5bae5ccd6557be0c0c855f427ec14a0d82678ecb437f3ea35e1538d0f7f8d70c3870b9a7caeb4458cc5e5d72a3204fb76ccb6c00b9de0f6c3d2b656e47ace73ad03628d2381156a02162fa8917eb4a479676ed27bb7bd5b5b76ad52f5dbdc2fab36fbb098ed39406fa18d48b1b92b9782601db0bb9b64d57ef23d1608f3bf4407d2c655f4b5f3a746ff772fbb124f7f2d8d81d70e3010a76bf394915933c0f93db91ed1285c6500b934ad26a6297e7f8208bb067fbbb3b6c770203010001a321301f301d0603551d0e041604148f8612c98cea25cae77b9225e49398749f270494300d06092a864886f70d01010c050003820201009ac4cb6058e4fdc2190b07def0223a337991102b8a58c97a80f8dcb050bbff86894e3afa15946ccdfd110cd75f49ec7a7b202daf5936b119e370476b165200731f9a297247e33ce2e2d4b0d5da863d7bf7b3c8643c959e70fd31e77ddbfcfbb75225c8e1d7d7f600c34c4583ac179e78054c62149341c25e42eb8c33b8867b7a64cb2aec82b5a74f3c2167a8bc268d18891655b30533356ab78fa18237d4cb9be9f69b8d4ec799ef643bef5793c0a71b39477317355cfa6afb5d29fbbd32df6e98438ba28527d283f8c3bf254ea9ab0afb3e7b4cfbfb412d26db90762897f48e1a2ff0e55a571e2ac6d445086a6fade19aae395dd2a657483e52fab4ae39d948898553580104734b8cffb3db98009384746313879d219a39a3dfcfc09d02ac9d94b2fef53f7f897e0b62bf4aed03fc63455891e14c56314ecd1b7e454fd9046febc66ecfa4f7544ca332218769acda583ed8d6a2cd7c69abc100737cb7160b050c38c81ccc120f25b2f5bc01b03bacba1238ca47f7a3adebdfa8906a515c7ccc733eb471f915170a48feedc6bc26140a02e2ecd38cb9c314afc2750ac1d99e603ef60dffbdee778ad398d2763bc97766bed808d273aab6823906c42596664b3453cba632fa94970729f9bc5168f5dd49615829de097a27639022565c9f4c02ce83006560dc36174d68b2c940df437cfbac8c392176479524ac0a4afb7b7e96d0" timestamp="1797411920" url="https://ruchej-dev.github.io/stopokhod-fdroid/fdroid/repo" version="20002">
+		<description>Self-hosted F-Droid repository for Stopokhod / Стопоход: official builds published by the author under the Stopokhod Non-Commercial License 1.1.</description>
+	</repo>
+	<application id="com.stopokhod.app">
+		<id>com.stopokhod.app</id>
+		<added>2026-12-16</added>
+		<lastupdated>2026-12-16</lastupdated>
+		<name>Stopokhod</name>
+		<summary>Private step tracker for Android</summary>
+		<desc>Stopokhod / Стопоход is a private step tracker for Android: today's steps,
+distance, calories, goal, multi-day report, workouts with GPS routes, widgets,
+switchable launcher icon, and CSV/JSON/GPX export. No accounts, ads or telemetry.
+
+This repository contains the official builds published by the author. The app
+is source-available under the Stopokhod Non-Commercial License 1.1: unmodified
+copies may be redistributed free of charge with attribution, links, name and
+icon preserved; modification, rebranding, advertising and paid features are
+prohibited.</desc>
+		<license>Proprietary</license>
+		<categories>Health &amp; Fitness</categories>
+		<category>Health &amp; Fitness</category>
+		<web>https://github.com/ruchej-dev/stopokhod</web>
+		<source>https://github.com/ruchej-dev/stopokhod</source>
+		<tracker>https://github.com/ruchej-dev/stopokhod/issues</tracker>
+		<changelog>https://github.com/ruchej-dev/stopokhod/blob/main/CHANGELOG.md</changelog>
+		<author>Alexander Grigoryevich Vinogradov</author>
+		<marketversion>1.5.0</marketversion>
+		<marketvercode>6</marketvercode>
+		<package>
+			<version>1.5.0</version>
+			<versioncode>6</versioncode>
+			<apkname>com.stopokhod.app_6.apk</apkname>
+			<hash type="sha256">3a62d1ed848b7a26a866c06effa6ff9854457b7f10d4b79b03d4ac0041d92a5c</hash>
+			<size>4059337</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-16</added>
+			<sig>a9bb502bacc96f7cfddd639fb3f748b4</sig>
+			<permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACTIVITY_RECOGNITION,FOREGROUND_SERVICE,FOREGROUND_SERVICE_HEALTH,FOREGROUND_SERVICE_LOCATION,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,com.stopokhod.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,health.READ_STEPS,health.WRITE_STEPS</permissions>
+			<nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode>
+		</package>
+	</application>
+</fdroid>

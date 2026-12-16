@@ -1,0 +1,23 @@
+Categories:
+  - Health & Fitness
+License: Proprietary
+AuthorName: Alexander Grigoryevich Vinogradov
+WebSite: https://github.com/ruchej-dev/stopokhod
+SourceCode: https://github.com/ruchej-dev/stopokhod
+IssueTracker: https://github.com/ruchej-dev/stopokhod/issues
+Changelog: https://github.com/ruchej-dev/stopokhod/blob/main/CHANGELOG.md
+Summary: Private step tracker for Android
+Description: |-
+  Stopokhod / Стопоход is a private step tracker for Android: today's steps,
+  distance, calories, goal, multi-day report, workouts with GPS routes, widgets,
+  switchable launcher icon, and CSV/JSON/GPX export. No accounts, ads or telemetry.
+
+  This repository contains the official builds published by the author. The app
+  is source-available under the Stopokhod Non-Commercial License 1.1: unmodified
+  copies may be redistributed free of charge with attribution, links, name and
+  icon preserved; modification, rebranding, advertising and paid features are
+  prohibited.
+AutoUpdateMode: None
+UpdateCheckMode: None
+CurrentVersion: 1.5.0
+CurrentVersionCode: 6
