@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stopokhod F-Droid repository</title>
+  <meta name="description" content="Self-hosted F-Droid repository with official Stopokhod / Стопоход builds published by the author.">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f3ee;
+      --surface: #ffffff;
+      --text: #1c1b1a;
+      --muted: #6b625c;
+      --line: #ded4c8;
+      --accent: #c2410c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161412;
+        --surface: #211e1b;
+        --text: #f3ede6;
+        --muted: #b8ada2;
+        --line: #3b342e;
+        --accent: #ff8a4c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: clamp(22px, 5vw, 40px);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+    }
+    .head { display: flex; gap: 18px; align-items: center; margin-bottom: 24px; }
+    .head img { width: 72px; height: 72px; border-radius: 18px; }
+    h1 { margin: 0; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.1; }
+    h2 { margin: 30px 0 8px; font-size: 1.1rem; }
+    p { margin: 0 0 12px; }
+    code {
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: color-mix(in srgb, var(--line) 55%, transparent);
+      font-size: 0.92em;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .muted { color: var(--muted); }
+    ol { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .button {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    @media (prefers-color-scheme: dark) { .button { color: #1a120d; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="head">
+      <img src="assets/icon.png" width="72" height="72" alt="Stopokhod icon">
+      <div>
+        <h1>Stopokhod / Стопоход</h1>
+        <p class="muted">Self-hosted F-Droid repository with official builds published by the author.</p>
+      </div>
+    </div>
+
+    <p><strong>Repository URL:</strong><br>
+      <code>https://ruchej-dev.github.io/stopokhod-fdroid/fdroid/repo</code>
+    </p>
+    <p><strong>Repository signing key (SHA-256):</strong><br>
+      <code>CBA0D532D307D3354AAD2907AF3883EA16490626FFE453F4EFDF9E3B14C4DA64</code>
+    </p>
+
+    <a class="button" href="fdroid/repo/">Open F-Droid repository index</a>
+
+    <h2>Add to F-Droid</h2>
+    <ol>
+      <li>Open F-Droid → <strong>Settings → Repositories → +</strong>.</li>
+      <li>Enter <code>https://ruchej-dev.github.io/stopokhod-fdroid/fdroid/repo</code>.</li>
+      <li>Verify the signing key fingerprint above.</li>
+      <li>Refresh the repository list and install <strong>Стопоход / Stopokhod</strong> (<code>com.stopokhod.app</code>).</li>
+    </ol>
+
+    <h2>Links</h2>
+    <p>
+      <a href="https://github.com/ruchej-dev/stopokhod">Source code and docs</a> ·
+      <a href="https://github.com/ruchej-dev/stopokhod/releases">GitHub Releases</a> ·
+      <a href="https://www.rustore.ru/catalog/app/com.stopokhod.app">RuStore</a> ·
+      <a href="https://ruchej-dev.github.io/">Author's site</a>
+    </p>
+    <p class="muted">
+      The APK signing key is the same as in GitHub Releases, so one channel can replace the other.
+      The F-Droid repository key only authenticates the repository index itself. Tooling is part of
+      Stopokhod and distributed under the Stopokhod Non-Commercial License 1.1.
+    </p>
+  </main>
+</body>
+</html>
